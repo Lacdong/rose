@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+  />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="theme-color" content="#070408" />
+  <title>Đóa Hoa Hồng 3D Nở Rộ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <main class="stage" aria-label="Cảnh 3D đóa hoa hồng dần nở rộ">
+    <div id="canvasHost"></div>
+
+    <header class="hero-caption" id="heroCaption">
+      <p class="eyebrow" id="bloomPhase">Đang hé nụ...</p>
+      <h1 class="title" id="bloomTitle">
+        Tặng người một đóa hoa đẹp nhất, mong người luôn vững bước trên đường dài.
+      </h1>
+    </header>
+
+    <div class="hint-pill" id="hintPill">
+      Kéo để xoay · Thu phóng 2 ngón / cuộn · Chạm vào 1 bông hoa để ngắm cận cảnh
+    </div>
+
+    <a
+      class="github-link"
+      href="https://github.com/Lacdong"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="GitHub của Lacdong"
+    >
+      <svg class="github-icon" viewBox="0 0 24 24" aria-hidden="true">
+        <path
+          fill="currentColor"
+          d="M12 1.5A10.5 10.5 0 0 0 8.68 22c.53.1.72-.23.72-.5v-1.76c-2.92.63-3.54-1.41-3.54-1.41-.48-1.22-1.17-1.54-1.17-1.54-.95-.65.07-.64.07-.64 1.05.08 1.61 1.08 1.61 1.08.94 1.61 2.46 1.15 3.06.88.1-.68.37-1.15.67-1.41-2.33-.26-4.78-1.17-4.78-5.19 0-1.15.41-2.08 1.08-2.82-.11-.26-.47-1.33.1-2.77 0 0 .88-.28 2.89 1.08a10.03 10.03 0 0 1 5.26 0c2.01-1.36 2.89-1.08 2.89-1.08.57 1.44.21 2.51.1 2.77.67.74 1.08 1.67 1.08 2.82 0 4.03-2.46 4.93-4.8 5.19.38.32.72.97.72 1.95v2.89c0 .28.19.61.73.5A10.5 10.5 0 0 0 12 1.5Z"
+        />
+      </svg>
+      <span>github.com/Lacdong</span>
+    </a>
+  </main>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
